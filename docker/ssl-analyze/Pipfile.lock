@@ -18,11 +18,12 @@
     "default": {
         "pem": {
             "hashes": [
-                "sha256:64afb669f05502c071d0706ee66e51471718ae248ba39624919da7b4ea73506e",
-                "sha256:c491833b092662626fd58a87375d450637d4ee94996ad9bbbd42593428e93e5a"
+                "sha256:440a32eff595c324e2b0654b003183d764c88081c4dd16c95abfc48a7e2f2588",
+                "sha256:98aa6b7581b782848a46e6a7429c46e1f30bc232558be43ebdc717b7f0fe18d5"
             ],
             "index": "pypi",
-            "version": "==21.2.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==26.1.0"
         }
     },
     "develop": {}
