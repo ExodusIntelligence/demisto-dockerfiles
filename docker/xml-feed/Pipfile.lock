@@ -18,12 +18,12 @@
     "default": {
         "xmltodict": {
             "hashes": [
-                "sha256:3d8d49127f3ce6979d40a36dbcad96f8bab106d232d24b49efdd4bd21716983c",
-                "sha256:dcd84b52f30a15be5ac4c9099a0cb234df8758624b035411e329c5c1e7a49089"
+                "sha256:396182a5be302c02b50e7bc0f82bc08e12b82c351454318813cc4f1ce2a61c39",
+                "sha256:5f589176a225584a0f8332ccf58af15d6188339ab1b8700e49ec7b08ba34c29e"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.9'",
-            "version": "==0.15.1"
+            "version": "==1.0.6"
         }
     },
     "develop": {}
